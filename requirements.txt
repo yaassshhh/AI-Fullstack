@@ -27,3 +27,4 @@ python-docx
 pandas
 openpyxl
 beautifulsoup4
+langchain_chroma
